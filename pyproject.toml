@@ -1,0 +1,10 @@
+[project]
+name = "hcp-targeting-copilot"
+version = "0.1.0"
+description = "A controlled HCP opportunity and targeting copilot."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[tool.uv]
+package = false
