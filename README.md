@@ -44,3 +44,24 @@ The MVP will not include:
 ## Design principle
 
 The LLM will interpret requests, select approved capabilities, retrieve evidence, and explain results. Tested SQL and Python will perform cohort construction, metric calculation, and ranking.
+
+## Local development
+
+### Requirements
+
+- Python 3.12
+- uv
+
+### Start the application
+
+```powershell
+uv run python -m app
+```
+
+A successful startup returns JSON with `"status": "ready"`.
+
+### Run the tests
+
+```powershell
+uv run python -m unittest discover -s tests/unit -v
+```
