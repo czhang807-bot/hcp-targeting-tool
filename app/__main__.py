@@ -1,15 +1,10 @@
 """Command-line entry point for the application."""
 
-from __future__ import annotations
-
-import json
-
-from app.config import get_startup_record
-
 
 def main() -> None:
-    """Start the application and print its status."""
-    print(json.dumps(get_startup_record(), indent=2, sort_keys=True))
+    """Start the HCP Opportunity & Targeting Copilot."""
+    print("HCP Opportunity & Targeting Copilot")
+    print("Status: Week 1 setup complete")
 
 
 if __name__ == "__main__":

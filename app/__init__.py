@@ -1,3 +1,3 @@
-"""HCP Opportunity and Targeting Copilot."""
+"""HCP Opportunity & Targeting Copilot application."""
 
 __version__ = "0.1.0"
