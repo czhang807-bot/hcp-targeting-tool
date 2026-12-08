@@ -60,11 +60,11 @@
 
 \- \[x] Create the project backlog
 
-\- \[ ] Verify all documented commands
+\- \[x] Verify all documented commands
 
-\- \[ ] Commit the completed Week 1 files
+\- \[x] Commit the completed Week 1 files
 
-\- \[ ] Push the repository to GitHub
+\- \[x] Push the repository to GitHub
 
 
 
