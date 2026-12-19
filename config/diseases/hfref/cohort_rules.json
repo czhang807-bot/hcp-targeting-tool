@@ -1,0 +1,39 @@
+{
+    "disease_id": "hfref",
+    "version": "1.0",
+    "data_period": {
+        "start_date": "2018-01-01",
+        "end_date": "2026-12-31"
+    },
+    "study_period": {
+        "start_date": "2024-01-01",
+        "end_date": "2025-12-31"
+    },
+    "cohort_type": "prevalent",
+    "reporting_periods": [
+        "annual",
+        "full_period"
+    ],
+    "patient_eligibility": {
+        "minimum_age": 18,
+        "age_reference": "study_end",
+        "minimum_diagnosis_dates": 2,
+        "minimum_diagnosis_gap_days": 30,
+        "diagnosis_window": "entire_available_history",
+        "minimum_study_period_diagnoses": 1,
+        "diagnosis_position": "any",
+        "exclude_diagnostic_claims": false
+    },
+    "patient_activity": {
+        "minimum_medical_activity_span_months": 12,
+        "medical_activity_scope": "any_condition",
+        "medical_activity_window": "entire_available_history",
+        "require_rx_activity_for_rx_metrics": true,
+        "minimum_rx_transactions_per_reporting_period": 1,
+        "rx_activity_status": "any"
+    },
+    "annual_reporting": {
+        "require_qualifying_diagnosis_in_year": true,
+        "require_rx_activity_for_rx_metrics_in_year": true
+    }
+}

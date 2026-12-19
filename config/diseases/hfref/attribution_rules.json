@@ -1,0 +1,36 @@
+{
+    "disease_id": "hfref",
+    "version": "1.0",
+    "attribution_method": "primary_decision_maker",
+    "attribution_type": "one_to_one",
+    "attribution_periods": [
+        "annual",
+        "full_period"
+    ],
+    "eligible_interactions": {
+        "diagnosis": {
+            "provider_role": "rendering",
+            "require_qualifying_diagnosis": true
+        },
+        "treatment": {
+            "provider_role": "prescriber",
+            "require_final_paid_status": true,
+            "treatment_group": "gdmt_pillars"
+        }
+    },
+    "specialty_priority": {
+        "CARDIOLOGY": 1,
+        "INTERNAL_MEDICINE": 2,
+        "FAMILY_MEDICINE": 3,
+        "NURSE_PRACTITIONER": 4,
+        "PHYSICIAN_ASSISTANT": 4
+    },
+    "ranking_hierarchy": [
+        "specialty_priority_asc",
+        "unique_interaction_dates_desc",
+        "most_recent_interaction_desc",
+        "hcp_id_asc"
+    ],
+    "count_unique_dates_across_interactions": true,
+    "unattributed_patient_handling": "retain_unassigned"
+}

@@ -1,0 +1,20 @@
+{
+    "disease_id": "hfref",
+    "disease_name": "Heart Failure with Reduced Ejection Fraction",
+    "code_system": "ICD-10-CM",
+    "version": "1.0",
+    "inclusion_codes": {
+        "systolic_hf": [
+            "I5020",
+            "I5021",
+            "I5022",
+            "I5023"
+        ],
+        "combined_hf": [
+            "I5040",
+            "I5041",
+            "I5042",
+            "I5043"
+        ]
+    }
+}

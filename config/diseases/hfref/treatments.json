@@ -1,0 +1,21 @@
+{
+    "disease_id": "hfref",
+    "version": "1.0",
+    "treatment_framework": "GDMT",
+    "gdmt_pillars": {
+        "RAAS_INHIBITION": ["ARNI", "ACEI", "ARB"],
+        "BETA_BLOCKER": ["BETA_BLOCKER"],
+        "MRA": ["MRA"],
+        "SGLT2I": ["SGLT2I"]
+    },
+    "additional_therapies": {
+        "DIURETICS": ["LOOP_DIURETIC"],
+        "ADDITIONAL_HF_THERAPY": ["SGC_STIMULATOR"]
+    },
+    "treatment_rules": {
+        "require_final_paid_status": true,
+        "deduplicate_fills": true,
+        "count_distinct_pillars": true,
+        "include_additional_therapies_in_pillar_count": false
+    }
+}

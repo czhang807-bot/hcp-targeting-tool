@@ -1,0 +1,56 @@
+{
+    "version": "1.0",
+    "disease_id": "hfref",
+    "metrics": [
+        {
+            "metric_id": "patient_volume",
+            "description": "Distinct eligible patients attributed to an HCP",
+            "unit": "count",
+            "requires_rx_activity": false
+        },
+        {
+            "metric_id": "patient_growth",
+            "description": "Year-over-year percentage change in attributed patient volume",
+            "unit": "percentage",
+            "baseline_year": 2024,
+            "comparison_year": 2025,
+            "zero_baseline_handling": "null"
+        },
+        {
+            "metric_id": "gdmt_three_plus_rate",
+            "description": "Percentage of Rx-active attributed patients exposed to at least three GDMT pillars during the reporting period",
+            "unit": "percentage",
+            "minimum_pillars": 3,
+            "requires_rx_activity": true
+        },
+        {
+            "metric_id": "gdmt_four_rate",
+            "description": "Percentage of Rx-active attributed patients exposed to all four GDMT pillars during the reporting period",
+            "unit": "percentage",
+            "minimum_pillars": 4,
+            "requires_rx_activity": true
+        },
+        {
+            "metric_id": "gdmt_mean_pillars",
+            "description": "Average number of distinct GDMT pillars observed per Rx-active attributed patient during the reporting period",
+            "unit": "mean",
+            "requires_rx_activity": true
+        },
+        {
+            "metric_id": "hospitalization_burden",
+            "description": "Distinct attributed patients with at least one HF-related hospitalization during the reporting period",
+            "unit": "count",
+            "requires_rx_activity": false
+        },
+        {
+            "metric_id": "prior_gdmt_hospitalization",
+            "description": "Distinct attributed patients hospitalized for HF following prior GDMT exposure",
+            "unit": "count",
+            "minimum_pillars": 3,
+            "lookback_window": "all_available_history",
+            "require_exposure_before_admission": true,
+            "requires_rx_activity": true,
+            "sensitivity_lookback_days": 365
+        }
+    ]
+}
